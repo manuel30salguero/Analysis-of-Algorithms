@@ -1,0 +1,5 @@
+Mon Nov 30 16:00:17 UTC 2026
+g++ (Debian 14.2.0-19) 14.2.0
+Linux b5cdec2415d4 6.18.57 #1 SMP Tue Oct 20 21:56:04 UTC 2026 x86_64 GNU/Linux
+CPU(s):                                  5
+Model name:                              AMD EPYC 9V74 80-Core Processor

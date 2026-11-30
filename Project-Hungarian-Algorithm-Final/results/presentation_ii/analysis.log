@@ -1,0 +1,14 @@
+             time_us_free_first  time_us_original  scans_free_first  scans_original     speedup  scan_ratio
+family                                                                                                     
+adversarial            3597.336          2861.317         1572352.0       1572352.0    0.795399    1.000000
+column_ramp         1010529.626        767253.965       358438400.0     358438400.0    0.759259    1.000000
+equal                  3272.171        753590.054         1048576.0     358438400.0  230.302773  341.833496
+near_ties              5054.939        823126.552         1058770.0     358392654.0  162.836100  338.499064
+planted                2657.447          2385.259         1048576.0       1048576.0    0.897575    1.000000
+uniform               65462.944         46247.339        18357796.0      18367200.0    0.706466    1.000512
+                     pairs  eligible  predicted  correct   objective    scans  expansions  peak_workspace  same_real_links  precision_pct  recall_pct  median_active_us
+metric   method                                                                                                                                                        
+distance free_first   7987     26719      26646    26500  3697007284   806810       61386            1676             7987      99.452075   99.180359          0.415938
+         original     7987     26719      26646    26500  3697007284  1936729      138006            1676             7987      99.452075   99.180359          0.447531
+iou      free_first   7987     26719      26650    26538  5605425677   796978       61061            1676             7987      99.579737   99.322579          0.414062
+         original     7987     26719      26650    26538  5605425677  1926327      137538            1676             7987      99.579737   99.322579          0.435656

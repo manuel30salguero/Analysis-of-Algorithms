@@ -1,0 +1,37 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/data/final_work/Project-Hungarian-Algorithm/build
+[  5%] Building CXX object CMakeFiles/assignment.dir/src/assignment.cpp.o
+[ 10%] Building CXX object CMakeFiles/assignment.dir/src/tracking.cpp.o
+[ 15%] Linking CXX static library libassignment.a
+[ 15%] Built target assignment
+[ 26%] Building CXX object CMakeFiles/lap_tracking_experiment.dir/src/tracking_experiment.cpp.o
+[ 26%] Building CXX object CMakeFiles/lap_benchmark.dir/src/benchmark.cpp.o
+[ 31%] Building CXX object CMakeFiles/lap_optimization_pilot.dir/src/optimization_pilot.cpp.o
+[ 36%] Building CXX object CMakeFiles/lap_main.dir/src/main.cpp.o
+[ 42%] Linking CXX executable lap_main
+[ 42%] Built target lap_main
+[ 47%] Building CXX object CMakeFiles/lap_optimization_final.dir/src/optimization_final.cpp.o
+[ 52%] Linking CXX executable lap_optimization_pilot
+[ 57%] Linking CXX executable lap_benchmark
+[ 57%] Built target lap_optimization_pilot
+[ 63%] Building CXX object CMakeFiles/lap_optimization_kitti.dir/src/optimization_kitti.cpp.o
+[ 63%] Built target lap_benchmark
+[ 68%] Building CXX object CMakeFiles/test_assignment.dir/tests/test_assignment.cpp.o
+[ 73%] Linking CXX executable lap_optimization_final
+[ 73%] Built target lap_optimization_final
+[ 78%] Building CXX object CMakeFiles/test_tracking.dir/tests/test_tracking.cpp.o
+[ 84%] Linking CXX executable lap_tracking_experiment
+[ 89%] Linking CXX executable test_assignment
+[ 89%] Built target lap_tracking_experiment
+[ 89%] Built target test_assignment
+[ 94%] Linking CXX executable lap_optimization_kitti
+[100%] Linking CXX executable test_tracking
+[100%] Built target lap_optimization_kitti
+[100%] Built target test_tracking

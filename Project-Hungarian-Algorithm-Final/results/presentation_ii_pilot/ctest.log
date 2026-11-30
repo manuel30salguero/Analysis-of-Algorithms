@@ -1,0 +1,10 @@
+Internal ctest changing into directory: /tmp/hungarian_pilot_build
+Test project /tmp/hungarian_pilot_build
+    Start 1: assignment
+1/2 Test #1: assignment .......................   Passed    0.07 sec
+    Start 2: tracking
+2/2 Test #2: tracking .........................   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.09 sec
